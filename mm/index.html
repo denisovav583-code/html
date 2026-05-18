@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">ресторан</h1>
+    <hr>
+    <form class="zakaz">
+        <fieldset>
+            <legend> выбор еды</legend>
+            <label>
+                <input type="checkbox" name="burger"/>
+                бургер количество:
+                 <input type="number" name="burger_q">
+            </label>
+             <label>
+                <input type="checkbox" name="chayrma"/>
+            шаурма
+            </label>
+             <label>
+                <input type="checkbox" name="pelmen" checked/>
+                пельмени
+            </label>
+        </fieldset>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus accusamus nihil possimus laborum adipisci minima esse eligendi, distinctio similique eveniet voluptate numquam soluta facere aspernatur quasi aperiam deleniti quas molestiae.</p>
+        <label >
+            <input type="checkbox" name=" soglasi" required>
+            я соглосен
+        </label>
+        <fieldset>
+           <legend> выбор напитков:</legend>
+           <label >
+           <input type="radio"  name="napit" value="sok">
+           sok
+           </label>
+           <label >
+           <input type="radio"name="napit" value="limonad" >
+           limonad
+           </label>
+           <label >
+           <input type="radio"name="napit" value="milk" >
+           milk
+           </label>
+        </fieldset>
+        <hr>
+        <label>
+            date:
+            <input type="datetime-local" name="date">
+        </label>
+        <select name="desert" >
+            <option value="tort" selected> торт  </option>
+             <option value="keks"> кекс </option>
+              <option value="rylet"> рулет </option>
+               <option value="koyft"> конфеты </option>
+        </select>
+        <input type="file" multiple name="file"/>
+        <textarea name="txt" ></textarea>
+        <button class="btn" type="submit">заказать</button>
+    </form>
+</body>
+</html>
